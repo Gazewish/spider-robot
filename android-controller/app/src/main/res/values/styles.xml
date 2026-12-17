@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SpiderController" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_primary</item>
+        <item name="colorOnPrimary">#07131E</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.SpiderController.BottomSheet</item>
+    </style>
+
+    <style name="ThemeOverlay.SpiderController.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.SpiderController.BottomSheet</item>
+    </style>
+
+    <style name="Widget.SpiderController.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/surface_card</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.SpiderController.TopRounded</item>
+    </style>
+
+    <style name="ShapeAppearance.SpiderController.TopRounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="Widget.SpiderController.DialDirButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="rippleColor">#2E38BDF8</item>
+        <item name="android:textColor">#BAE6FD</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="iconGravity">textTop</item>
+        <item name="iconPadding">2dp</item>
+        <item name="iconSize">22dp</item>
+        <item name="iconTint">@color/cat_motion_accent</item>
+    </style>
+
+    <style name="Widget.SpiderController.TurnPillButton" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="backgroundTint">@color/cat_motion_bg</item>
+        <item name="rippleColor">#3338BDF8</item>
+        <item name="android:textColor">#E0F2FE</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">6dp</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconTint">@color/cat_motion_accent</item>
+        <item name="strokeColor">@color/cat_motion_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.SpiderController.BentoBase" parent="Widget.Material3.Button.UnelevatedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="iconGravity">textTop</item>
+        <item name="iconPadding">5dp</item>
+        <item name="iconSize">20dp</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.SpiderController.PoseButton" parent="Widget.SpiderController.BentoBase">
+        <item name="backgroundTint">@color/cat_pose_bg</item>
+        <item name="strokeColor">@color/cat_pose_stroke</item>
+        <item name="iconTint">@color/cat_pose_accent</item>
+        <item name="rippleColor">#2BFBBF24</item>
+    </style>
+
+    <style name="Widget.SpiderController.InteractButton" parent="Widget.SpiderController.BentoBase">
+        <item name="backgroundTint">@color/cat_interact_bg</item>
+        <item name="strokeColor">@color/cat_interact_stroke</item>
+        <item name="iconTint">@color/cat_interact_accent</item>
+        <item name="rippleColor">#2B34D399</item>
+    </style>
+
+    <style name="Widget.SpiderController.DanceButton" parent="Widget.SpiderController.BentoBase">
+        <item name="backgroundTint">@color/cat_dance_bg</item>
+        <item name="strokeColor">@color/cat_dance_stroke</item>
+        <item name="iconTint">@color/cat_dance_accent</item>
+        <item name="rippleColor">#2BA78BFA</item>
+    </style>
+</resources>

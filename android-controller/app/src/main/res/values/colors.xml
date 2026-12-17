@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Obsidian Cockpit Base -->
+    <color name="bg_canvas">#0A0D14</color>
+    <color name="surface_card">#121722</color>
+    <color name="surface_elevated">#182030</color>
+    <color name="surface_tile">#161D2B</color>
+    <color name="stroke_subtle">#252F42</color>
+    <color name="stroke_bright">#34445E</color>
+
+    <!-- Text Hierarchy -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_tertiary">#64748B</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- Category 1: Motion (Glacier Cyan) -->
+    <color name="accent_primary">#38BDF8</color>
+    <color name="cat_motion_bg">#122236</color>
+    <color name="cat_motion_bg_active">#173554</color>
+    <color name="cat_motion_stroke">#244163</color>
+    <color name="cat_motion_accent">#38BDF8</color>
+
+    <!-- Category 2: Emergency Stop (Crimson Coral) -->
+    <color name="stop_bg">#281219</color>
+    <color name="stop_stroke">#882940</color>
+    <color name="stop_icon">#FB7185</color>
+
+    <!-- Category 3: Static Poses (Warm Amber Gold) -->
+    <color name="cat_pose_bg">#1B1813</color>
+    <color name="cat_pose_bg_active">#2E2514</color>
+    <color name="cat_pose_stroke">#3B311E</color>
+    <color name="cat_pose_accent">#FBBF24</color>
+
+    <!-- Category 4: Interactive Actions (Emerald Mint) -->
+    <color name="cat_interact_bg">#111F1C</color>
+    <color name="cat_interact_bg_active">#14332C</color>
+    <color name="cat_interact_stroke">#1F3F38</color>
+    <color name="cat_interact_accent">#34D399</color>
+
+    <!-- Category 5: Dance Performances (Aurora Violet) -->
+    <color name="cat_dance_bg">#181526</color>
+    <color name="cat_dance_bg_active">#281F45</color>
+    <color name="cat_dance_stroke">#332A52</color>
+    <color name="cat_dance_accent">#A78BFA</color>
+
+    <!-- Connection Status Pills -->
+    <color name="status_connected_bg">#10261F</color>
+    <color name="status_connected_stroke">#1F5744</color>
+    <color name="status_connected_dot">#34D399</color>
+    <color name="status_connected_text">#6EE7B7</color>
+
+    <color name="status_connecting_bg">#272011</color>
+    <color name="status_connecting_stroke">#54401A</color>
+    <color name="status_connecting_dot">#FBBF24</color>
+    <color name="status_connecting_text">#FDE68A</color>
+
+    <color name="status_disconnected_bg">#171E2C</color>
+    <color name="status_disconnected_stroke">#2A354A</color>
+    <color name="status_disconnected_dot">#64748B</color>
+    <color name="status_disconnected_text">#CBD5E1</color>
+
+    <color name="status_error_bg">#2A141A</color>
+    <color name="status_error_stroke">#632334</color>
+    <color name="status_error_dot">#FB7185</color>
+    <color name="status_error_text">#FDA4AF</color>
+</resources>

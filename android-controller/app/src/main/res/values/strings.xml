@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">四足蜘蛛</string>
+    <string name="status_disconnected">点击连接</string>
+    <string name="status_connecting">连接中…</string>
+    <string name="status_connected">已连接</string>
+    <string name="section_motion">运动操控</string>
+    <string name="section_pose">姿态保持</string>
+    <string name="section_interact">互动动作</string>
+    <string name="section_dance">舞蹈表演</string>
+    <string name="btn_servo_calibration">8 路舵机单控微调</string>
+    <string name="hint_connect_first">先连蜘蛛 WiFi，再点右上角连接</string>
+    <string name="sheet_conn_title">连接设置</string>
+    <string name="sheet_conn_subtitle">先在手机 WiFi 中连接蜘蛛热点，再确认地址与端口</string>
+    <string name="sheet_servo_title">舵机单控微调</string>
+    <string name="sheet_servo_subtitle">拖动滑块实时发送单舵机角度（0°–180°）</string>
+</resources>
