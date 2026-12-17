@@ -1,0 +1,51 @@
+# Build & IDE artifacts
+.gradle/
+.idea/
+build/
+out/
+target/
+*.iml
+local.properties
+*.apk
+*.aab
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Secrets & local runtime state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+*.db
+*.sqlite
+*.sqlite3
+
+# Large binaries & personal datasets
+*.deb
+*.zip
+*.tar.gz
+*.7z
+*.bin
+*.pth
+*.onnx
+dataset/
+dataset_archive/
+snapshots/
+videos/
+audio/
+
+# OS
+.DS_Store
+Thumbs.db
